@@ -8,21 +8,32 @@ Produk ini dibuat sebagai tugas responsi mata kuliah PGWEB.
 
 ---
 
+## Tautan
+
+| | |
+|---|---|
+| **Demo (GitHub Pages)** | https://miftahts.github.io/pgweb-studikasus/ |
+| **Repositori GitHub** | https://github.com/miftahts/pgweb-studikasus |
+
+> **Catatan:** GitHub Pages hanya menyajikan file statis (HTML, CSS, JS). Halaman tabel (PHP), data kafe dari MySQL, dan layer WMS GeoServer hanya berjalan penuh di server lokal (XAMPP + GeoServer).
+
+---
+
 ## Daftar Isi
-1. [Latar Belakang](#-latar-belakang)
-2. [Tujuan](#-tujuan)
-3. [Deskripsi Produk & Fitur](#-deskripsi-produk--fitur)
-4. [Teknologi Pembangun](#-teknologi-pembangun)
-5. [Arsitektur Sistem](#-arsitektur-sistem)
-6. [Struktur Folder](#-struktur-folder)
-7. [Sumber Data](#-sumber-data)
-8. [Struktur Database](#-struktur-database)
-9. [Penjelasan Kode Penting](#-penjelasan-kode-penting)
-10. [Tangkapan Layar](#-tangkapan-layar)
-11. [Cara Instalasi & Menjalankan](#-cara-instalasi--menjalankan)
-12. [Konfigurasi GeoServer (WMS)](#-konfigurasi-geoserver-wms)
-13. [Rencana Pengembangan](#-rencana-pengembangan)
-14. [Pembuat & Lisensi](#-pembuat--lisensi)
+1. [Latar Belakang](#latar-belakang)
+2. [Tujuan](#tujuan)
+3. [Deskripsi Produk & Fitur](#deskripsi-produk--fitur)
+4. [Teknologi Pembangun](#teknologi-pembangun)
+5. [Arsitektur Sistem](#arsitektur-sistem)
+6. [Struktur Folder](#struktur-folder)
+7. [Sumber Data](#sumber-data)
+8. [Struktur Database](#struktur-database)
+9. [Penjelasan Kode Penting](#penjelasan-kode-penting)
+10. [Tangkapan Layar](#tangkapan-layar)
+11. [Cara Instalasi & Menjalankan](#cara-instalasi--menjalankan)
+12. [Konfigurasi GeoServer (WMS)](#konfigurasi-geoserver-wms)
+13. [Rencana Pengembangan](#rencana-pengembangan)
+14. [Pembuat & Lisensi](#pembuat--lisensi)
 
 ---
 
