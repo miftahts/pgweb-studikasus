@@ -251,7 +251,7 @@ L.control.layers(
 
 1. **Salin proyek**
    ```bash
-   git clone https://github.com/<username>/miyongmap.git
+   git clone https://github.com/miftahts/pgweb-studikasus.git
    ```
    Pindahkan folder ke `C:\xampp\htdocs\kafe-miyong\` (pastikan `index.html` langsung berada di folder tersebut).
 2. **Jalankan** Apache dan MySQL pada XAMPP Control Panel.
