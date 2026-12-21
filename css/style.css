@@ -1,0 +1,105 @@
+:root { --biru:#1a00ab; --kuning:#ffdd5e; --kucing:#ffc910; --merah:#ff5a3c; --merah-gelap:#9c1a0a; --tinta:#14083d; }
+body { font-family:'Bricolage Grotesque',sans-serif; background:var(--biru); color:#fff; }
+
+/* Navbar */
+.navbar { background:var(--kuning); height:56px; padding:0; box-shadow:0 2px 6px rgba(0,0,0,.25); }
+.navbar-brand { display:flex; align-items:center; gap:.4rem; color:#ff3b30; font-weight:800; font-size:1.3rem; }
+.navbar-brand svg { width:28px; height:28px; fill:#ff3b30; }
+.navbar .nav-btns { display:flex; gap:.6rem; }
+
+/* Tombol gradasi merah */
+.btn-meow { display:inline-flex; align-items:center; gap:.45rem; color:#fff; font-weight:800; border:1px solid rgba(255,255,255,.25); border-radius:999px; padding:.4rem 1.1rem; text-decoration:none; background:linear-gradient(180deg,#ff6a4d,var(--merah-gelap)); box-shadow:0 4px 8px rgba(0,0,0,.35); transition:transform .12s, filter .12s; }
+.btn-meow:hover { color:#fff; transform:translateY(-2px); filter:brightness(1.1); }
+.btn-meow svg { width:20px; height:20px; fill:#fff; }
+.btn-meow.aktif { box-shadow:0 0 0 3px #fff, 0 4px 8px rgba(0,0,0,.35); }
+.btn-besar { font-size:1.6rem; padding:.8rem 2.6rem; }
+
+/* Beranda */
+.hero { min-height:calc(100vh - 56px); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:2rem 1rem; }
+.hero img { width:min(300px,65vw); height:auto; }
+.hero h1 { font-size:clamp(1.5rem,4vw,2.2rem); font-weight:800; margin:1.2rem 0 2.2rem; }
+
+/* Tabel */
+.judul { font-weight:800; font-size:clamp(1.6rem,4vw,2.2rem); }
+.cari-pil { border:0; border-radius:999px; padding:.6rem 1.2rem; max-width:360px; font-weight:600; box-shadow:0 4px 8px rgba(0,0,0,.3); }
+.tabel-kartu { background:#fff; color:var(--tinta); border-radius:18px; overflow:hidden; box-shadow:0 6px 16px rgba(0,0,0,.35); }
+.table { margin:0; }
+.table thead th { background:var(--kuning); color:var(--tinta); font-weight:800; border:0; padding:.9rem 1rem; white-space:nowrap; }
+.table td { padding:.8rem 1rem; vertical-align:middle; }
+.table .btn-meow { padding:.2rem .9rem; font-size:.9rem; white-space:nowrap; }
+
+/* Peta */
+#peta { position:fixed; inset:56px 0 0 0; }
+.panel { position:absolute; z-index:1000; top:70px; left:60px; width:310px; max-height:calc(100vh - 150px); display:flex; flex-direction:column; overflow:hidden; background:#fff; color:var(--tinta); border-radius:18px; box-shadow:0 6px 16px rgba(0,0,0,.4); }
+.panel input { border:0; border-bottom:3px solid var(--kuning); border-radius:0; padding:.8rem 1rem; font-weight:600; }
+.panel input:focus { box-shadow:none; background:#fffbe6; }
+#daftar { overflow-y:auto; }
+.item { padding:.7rem 1rem; border-bottom:1px solid #eee; cursor:pointer; }
+.item:hover,.item:focus-visible { background:#fff3b8; outline:0; }
+.item small { color:#555; }
+.pin { width:34px; height:34px; border-radius:50%; background:linear-gradient(180deg,#ff6a4d,var(--merah-gelap)); border:2px solid #fff; box-shadow:0 3px 6px rgba(0,0,0,.4); display:grid; place-items:center; }
+.pin svg { width:18px; height:18px; fill:#fff; }
+.leaflet-popup-content-wrapper { border-radius:14px; color:var(--tinta); }
+.popup-judul { font-weight:800; font-size:1rem; margin-bottom:.4rem; }
+.popup-btn { display:inline-block; margin-top:.5rem; color:#fff!important; font-weight:700; border-radius:999px; padding:.2rem .9rem; text-decoration:none; background:linear-gradient(180deg,#ff6a4d,var(--merah-gelap)); }
+:focus-visible { outline:3px solid var(--kuning); outline-offset:2px; }
+@media (max-width:767px){ .panel{ top:auto; bottom:12px; left:12px; right:12px; width:auto; max-height:38vh; } .navbar-brand{font-size:1.1rem;} .btn-meow{padding:.35rem .8rem;} }
+
+/* =====================================
+   FITUR LOKASIKU & CAFE TERDEKAT
+===================================== */
+
+#btn-lokasi {
+  margin: 12px 12px 5px;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(
+    180deg,
+    #2878ff,
+    #155dcc
+  );
+
+  color: white;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 800;
+
+  cursor: pointer;
+  transition: .2s;
+}
+
+#btn-lokasi:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+
+#btn-lokasi:disabled {
+  opacity: .6;
+  cursor: wait;
+  transform: none;
+}
+
+#status-lokasi {
+  padding: 5px 12px 10px;
+  font-size: 11px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.jarak-kafe {
+  display: inline-block;
+  margin-top: 4px;
+  color: #2878ff !important;
+  font-weight: 800;
+}
+
+.item strong {
+  color: var(--tinta);
+}
+
+/* Marker lokasi pengguna */
+.leaflet-interactive {
+  cursor: pointer;
+}
